@@ -123,6 +123,7 @@ The app:
 | Mavic Pro series / Mavic 2 Pro/Zoom | ✅ |
 | Avata / Avata 2 / FPV Racer / FPV Racer 2 / Flip / Neo / Neo 2 | ✅ |
 | Phantom 4 STD/ADV/PRO/PRO V2/MS / Inspire 2 / Spark | ✅ |
+| Lito X1 | ✅ |
 
 ## Step-by-step tutorial
 
